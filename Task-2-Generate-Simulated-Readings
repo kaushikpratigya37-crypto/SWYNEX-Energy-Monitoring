@@ -1,0 +1,29 @@
+# SWYNEX IoT Internship – Task 02
+## Generate Simulated Readings
+
+### Project Overview
+A Python-based simulator for generating fictional energy monitoring sensor readings and identifying missing or invalid values.
+
+### Key Features
+- Generates 160 timestamped sensor readings.
+- Simulates data from 8 sensors.
+- Introduces random missing values.
+- Validates watts, voltage and status fields.
+- Flags readings using quality indicators.
+- Exports results into CSV format.
+
+### Technologies Used
+- Python
+- CSV
+- Data Validation
+- Sensor Data Simulation
+
+### Output Summary
+- Total Records: 160
+- OK Records: 140
+- Missing Records: 20
+
+### Objective
+To understand sensor-data generation, data quality checking and validation in an IoT-based energy monitoring system.
+
+**SWYNEX Technologies | IoT Internship | Task 02**
